@@ -1,0 +1,125 @@
+
+
+*{ margin:0; padding:0; font-family:Microsoft YaHei;}
+.clear{ clear:both;}
+.fl{ float:left;}
+.fr{ float:right;}
+img{ border:none;}
+a{ text-decoration:none;}
+a:hover{ text-decoration:underline;}
+li{ list-style-type:none;}
+.ofh{overflow:hidden;}
+.center{   }
+.em{ text-indent:2em;}
+
+nav.vertical ul li{	display:block;}/* vertical menu */
+nav.horizontal ul li{	display: inline-block;}/* horizontal menu */
+img{max-width:100%;}
+/*end reset*/
+body { background:#000;}
+
+.wrap{ width:1024px; height:auto; padding:10px; margin:auto; background:#555;
+ 
+}
+.header{
+ 
+}
+.logo{
+	float: left;
+}
+
+
+
+.h_main{ width:1024px; background:#333;}
+.nav {
+	width: 72%;
+	float: left;
+}
+.nav li.active h3 span{
+	color:#F51055;
+}
+.nav li {
+	border-right: 1px solid rgba(32, 32, 32, 1);
+	width: 14.333%;
+	display: inline-block;
+	margin-right: -4px;
+}
+.nav li:last-child{
+	margin-right: 0;
+}
+.nav li a{
+	line-height: 2.2em;
+	display: block;
+	color: #b4b4b4;
+	font-size: 1.2em;
+	padding: 8px;
+	text-align: center;
+	letter-spacing: 0px;
+	font-family: 'Anaheim', sans-serif;
+}
+.nav li a:hover {
+	color: #9C9C9C;
+
+}
+/*search*/
+.search{
+	width:20%;
+	float: right;
+	margin:10px;
+	background: #C9C9C9;
+	border-radius:5px;
+}
+.search input[type="text"]{
+	font-size: 13px;
+	padding: 6px 10px;
+	border: none;
+	outline: none;
+	color: #555555;
+	background: none;
+	width:76.333%;
+}
+.search input[type="submit"]{
+	background: url('../images/search.png') no-repeat 4px 4px;
+	padding:2px 10px;
+	width: 16px;
+	border: none;
+	cursor: pointer;
+}
+/*--Slider--*/
+.container { width:1024px; margin:auto; height:500px;}
+.container2 { width:1024px; margin:auto; height:300px;}
+
+/*main*/
+.main{ }
+
+.bm_title{width:1024px; height:30px; background:#999; font-size:16px; color:#eee; line-height:30px; margin:5px auto;}
+.bm_des{width:1004px; padding:10px; height:auto; margin:auto;font-size:14px; color:#ddd;}
+.bm_des p{ text-indent:2em;font-size:14px; color:#ddd;}
+
+.bm_title a{ font-size:16px; color:#eee; line-height:30px; padding-left:10px;}
+.bm_list{ width:1024px; height:auto; margin:auto;}
+.bm_list li{width:230px; height:160px; float:left; margin:12px;}
+.bm_list li img{ width:230px; height:160px;}
+
+
+
+
+.footer{width:1024px; border-top:2px solid #999; height:auto; margin:10px auto; text-align:center; font-size:14px; line-height:36px; color:#fff;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
